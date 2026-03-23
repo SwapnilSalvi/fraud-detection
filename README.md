@@ -34,6 +34,14 @@ This project builds a machine learning model to detect fraudulent credit card tr
   * `V1–V28` (PCA-transformed anonymized features)
   * `Class` (Target: 0 = Normal, 1 = Fraud)
 
+Dataset is not included in this repository due to size limitations.
+
+Download it from:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+Place the file in:
+data/creditcard.csv
+
 ---
 
 ## 🔍 Exploratory Data Analysis (EDA)
