@@ -220,8 +220,4 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-**Swapnil Salvi**
-
----
-
-## ⭐ If you found this project useful, give it a star!
+Built as part of a hands-on machine learning learning journey.
